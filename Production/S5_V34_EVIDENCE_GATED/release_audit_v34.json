@@ -1,0 +1,21 @@
+{
+  "version": "QAHS-V3.4-EVIDENCE-GATED-S5",
+  "validation": {
+    "python_compile": true,
+    "test_s5_production": "5/5 PASS",
+    "test_collaborative_v33": "PASS",
+    "test_evidence_gated_v34": "5/5 PASS",
+    "manifest_witness_checks": "27/27 PASS",
+    "shell_syntax": "PASS",
+    "smoke_no_quantum": "PASS"
+  },
+  "files": {
+    "evidence_gated_qahs_s5.py": "c3d620ab4ba489fb2ac95c8ca807093b59fce7aab8288fb5a390f77c9cd4e900",
+    "run_s5_benchmark.py": "76036c12b28cdc0c99bd3e669dc6d2c08ce94330ed510ed69be8de98afddddbb",
+    "RUN_ARBITRATION_PAPER.sh": "6eeb6b122030bd5c9d7acfd2bfc2e9c886c70628cab6284b2ed2f2aa180e7a69",
+    "RUN_ARBITRATION_EXTENDED.sh": "9321cd7b0f8364f57413678fa2a5e6af572b1ff32716ed13a4920cd86e8507a3",
+    "README_QAHS_V34_ARBITRATION.md": "551cc60da9d060853839ba3250d931f8fe54148d6a37e3cb47dd44b1f36cfa59",
+    "CHANGELOG_V34.md": "1d6f8f56e9703adc2293223f3dc3618ea070251b75e44e231168a67a3a88b348",
+    "VERSION_V34.txt": "8e043d085b3fb15e730d25fcc78626bd4b4de692d78eff76d27bb0a79b95f116"
+  }
+}
