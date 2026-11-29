@@ -55,3 +55,12 @@ solved in 1 action ($0.02).
    score (same criteria, LLM bonus weight 0), and the arbiter re-scores both actions with almost the
    same function. So on disagreement QAHS's action will usually score higher; whether it clears
    the 0.08 margin decides how often QAHS overrides. Worth reporting the override rate.
+
+## Status (2026-11-29)
+
+Claude Opus 5.5 arbitration run: **partial, stopped by the API credit running out** during the
+T02 warm transfer episode ("credit balance is too low", HTTP 400). 12 of 18 episodes finished
+(G01-G05, A01-A03, transfer source, T01 cold and warm, T02 cold), costing $3.89. The commit for
+this checkpoint says 11 episodes; the correct count is 12. No report or SAI yet. To finish, add
+credit and rerun `bash RUN_ARBITRATION_CLAUDE.sh`: `--resume` reuses the finished episodes, and
+the launcher reruns the incomplete transfer block (source, T01, T02) in one pass, about $1.50 more.
