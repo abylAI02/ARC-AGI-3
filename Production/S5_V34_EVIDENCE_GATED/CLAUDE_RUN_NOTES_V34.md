@@ -63,4 +63,5 @@ T02 warm transfer episode ("credit balance is too low", HTTP 400). 12 of 18 epis
 (G01-G05, A01-A03, transfer source, T01 cold and warm, T02 cold), costing $3.89. The commit for
 this checkpoint says 11 episodes; the correct count is 12. No report or SAI yet. To finish, add
 credit and rerun `bash RUN_ARBITRATION_CLAUDE.sh`: `--resume` reuses the finished episodes, and
-the launcher reruns the incomplete transfer block (source, T01, T02) in one pass, about $1.50 more.
+the launcher reruns the incomplete transfer block (source, T01, T02) in one pass. That is 10 more
+episodes (4 transfer reruns, T02 warm, T03 cold and warm, 3 robustness), about $3.20 at $0.32 each.
